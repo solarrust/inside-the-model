@@ -108,6 +108,8 @@ UMAP, 15 соседей, `minDist` 0,1, зерно 42. Из 10 настоящи�
 | откатить последние изменения в репозитории | «Как редактировать файлы на GitHub» (git-cli — 83-е) | «Как ребейзить ветку» (git-cli — 9-е) | «Как создать ишью на GitHub» |
 
 Английский запрос находит русскую статью: модели многоязычные.
+
+Запрос из демо (29.11.2026, e5 на векторах int8): «как поменять визуальный порядок». По смыслу: will-change 0,849, «Что такое изменяющаяся область» 0,845, order 0,844. По словам первым идёт order.
 Полные выдачи: `results/e5-experiments.txt`, `results/gemma-experiments.txt`.
 
 ## Арифметика смыслов
@@ -152,3 +154,44 @@ UMAP, 15 соседей, `minDist` 0,1, зерно 42. Из 10 настоящи�
 - `demo/ (в блоге public/data/doka-embeddings/)e5.bin` — векторы e5 в int8 (345 КБ). Совпадение топ-10 соседей с float32 — 98,6%.
 - Запрос считает в браузере та же модель e5-small через transformers.js 4.3.2 (CDN jsdelivr), загрузка ~135 МБ один раз.
 - Поиск всегда идёт по векторам e5, переключатель меняет только карту.
+
+## Английские запросы в демо (29.11.2026, e5-small q8 в браузере)
+
+Переводы русских запросов дают другой порядок:
+
+- «lay out the cards in even rows and columns»: grid-auto-flow, grid-template, grid-auto-columns/rows.
+- «how does a blind person learn what's in a picture»: prefers-reduced-transparency, «Как описывать картинки», figure/figcaption.
+- «remember the user's settings so they survive a reload»: beforeunload, unload, load.
+- «the header doesn't scroll away»: scroll-behavior, head, scroll-margin.
+- «how to change the visual order»: order, «Что такое изменяющаяся область», will-change.
+
+Русский запрос из вступления в демо (int8, 29.11.2026): «разложить карточки ровными рядами и колонками» → grid-template, grid-auto-columns/rows, grid-template-rows. grid-template первый и в демо.
+
+## Как улучшить поиск агента: замеры в демо (29.11.2026, e5-small q8, точки int8)
+
+Место нужной статьи. «По словам» здесь BM25 по тем же стемам из 5 букв (k1 = 1,2, b = 0,75). Гибрид — RRF (k = 60) мест по смыслу и BM25.
+
+| Запрос | Нужная статья | По смыслу | BM25 | Гибрид |
+|---|---|---|---|---|
+| разложить карточки ровными рядами и колонками | css/grid-template | 1 | 15 | 3 |
+| center a div horizontally and vertically | recipes/center | 1 | нет совпадений | 4 |
+| как незрячий человек узнает, что нарисовано на картинке | a11y/how-to-describe-pictures | 1 | 2 | 1 |
+| запомнить настройки пользователя, чтобы не пропали после перезагрузки | js/local-storage | 42 | 49 | 16 |
+| шапка не уезжает при прокрутке | css/position-sticky | 28 | нет совпадений | 59 |
+| как поменять визуальный порядок | css/order | 3 | 1 | 1 |
+
+Переформулировка запроса словами документации (только поиск по смыслу):
+
+- шапка не уезжает при прокрутке → 28; шапка сайта остаётся наверху при прокрутке страницы → 7; закрепить шапку сайта при прокрутке → 47; элемент прилипает к краю экрана при прокрутке → 3; липкий элемент → 1.
+- запомнить настройки пользователя, чтобы не пропали после перезагрузки → 42; сохранить данные в браузере между перезагрузками страницы → 2 (первый sessionStorage).
+
+Описание статьи position: sticky: «Уникальное позиционирование, которое создаёт липкий элемент.»
+
+Отдельные слова у e5 почти неразличимы: косинус grid~flex 0,833, grid~onclick 0,830, flex~onclick 0,827, addEventListener~onclick 0,847 (query: префикс).
+
+## Как ищут большие сервисы (источники проверены 29.11.2026)
+
+- OpenAI, [Retrieval](https://developers.openai.com/api/docs/guides/retrieval): `text-embedding-3-small` упомянута только в примечании к таблице-примеру, какой моделью строятся векторные хранилища, страница не говорит; `ranking_options.hybrid_search` — "control how reciprocal rank fusion balances semantic embedding matches vs. sparse keyword matches". Чанки по умолчанию 800 токенов с перекрытием 400.
+- OpenAI, [File search](https://developers.openai.com/api/docs/guides/tools-file-search): "retrieve information in a knowledge base of previously uploaded files through semantic and keyword search".
+- Anthropic, [Embeddings](https://platform.claude.com/docs/en/build-with-claude/embeddings): "Anthropic does not offer its own embedding model." Дальше гайд про Voyage AI.
+- Claude Code, [Pragmatic Engineer](https://newsletter.pragmaticengineer.com/p/building-claude-code-with-boris-cherny): пересказ автора рассылки, не прямая речь. Команда пробовала "local vector databases" и "recursive model-based indexing"; "Plain glob and grep, driven by the model, beat everything." Про Voyage на этой странице ничего нет.

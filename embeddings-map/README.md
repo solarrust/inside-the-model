@@ -1,4 +1,4 @@
-# Measurements for "[How a word becomes a point in space: embeddings](https://blog.alena.rocks/en/embeddings-map/)"
+# Measurements for "[A map of meaning: how a model guesses what you're asking](https://blog.alena.rocks/en/embeddings-map/)"
 
 Series "How a model works inside", part 2. Every number in the article comes from here. The detailed write-up with tables is in [`FINDINGS.md`](FINDINGS.md) (in Russian). Русская версия ниже.
 
@@ -39,13 +39,14 @@ Queries, the arithmetic vocabulary and `results/*-experiments.txt` are in Russia
 - **Article in another section**: 7 or more of its 10 neighbors come from another section. Counted in the model's space, not on the map.
 - **Chance level**: same-section neighbors under random choice, 23.4% (from section sizes); related articles among 10 random ones, 10 / 909 = 1.1%.
 - **Word search** is naive: matching the first 5 letters of words of 3+ letters in the title and description.
+- **Tips section**: BM25 (k1 = 1.2, b = 0.75) on the same 5-letter stems and the RRF hybrid (k = 60) were computed with a one-off script in the demo's browser console, on the int8 vectors. That script isn't here; the ranks are in `FINDINGS.md`.
 - **Word arithmetic**: a vocabulary of 58 words, words are encoded as queries. Two variants: with and without the input words among candidates. The trick: Mikolov et al., 2013, [N13-1090](https://aclanthology.org/N13-1090/); the critique: Nissim et al., [arXiv:1905.09866](https://arxiv.org/abs/1905.09866).
 - The ranks of target articles (28, 47, 83 and so on) and the 82% share of the token table in e5's weights are not printed by the scripts. `FINDINGS.md` explains how they were obtained.
 - Doka commit at measurement time: `e0dce45`. With a newer commit the numbers will shift a little.
 
 ---
 
-# Замеры для статьи «[Как слово становится точкой в пространстве: эмбеддинги](https://blog.alena.rocks/embeddings-map/)»
+# Замеры для статьи «[Карта смыслов: как модель угадывает, о чём вы спрашиваете](https://blog.alena.rocks/embeddings-map/)»
 
 Серия «Как модель устроена внутри», часть 2. Все цифры статьи посчитаны здесь. Подробный разбор с таблицами лежит в [`FINDINGS.md`](FINDINGS.md).
 
@@ -84,6 +85,7 @@ Queries, the arithmetic vocabulary and `results/*-experiments.txt` are in Russia
 - **Статья в чужом разделе**: 7 и больше из 10 её соседей из другого раздела. Считается в пространстве модели, а не на карте.
 - **Случайный уровень**: соседи из того же раздела при случайном выборе 23,4% (по размерам разделов), связанные статьи среди 10 случайных 10 / 909 = 1,1%.
 - **Поиск по словам** наивный: совпадение первых 5 букв у слов от 3 букв в заголовке и описании.
+- **Раздел советов**: BM25 (k1 = 1,2, b = 0,75) на тех же основах из 5 букв и гибрид через RRF (k = 60) я считала разовым скриптом в консоли браузера на демо, на векторах int8. Этого скрипта здесь нет, места записаны в `FINDINGS.md`.
 - **Арифметика слов**: словарь из 58 слов, слова кодируются как запросы. Два варианта: входные слова среди кандидатов и без них. Приём: Mikolov et al., 2013, [N13-1090](https://aclanthology.org/N13-1090/). Критика: Nissim et al., [arXiv:1905.09866](https://arxiv.org/abs/1905.09866).
 - Места нужных статей в выдаче (28, 47, 83 и т. п.) и долю 82% таблицы токенов в весах e5 скрипты не печатают. Как они получены, написано в `FINDINGS.md`.
 - Коммит Доки на момент замера: `e0dce45`. С новым коммитом цифры немного сдвинутся.

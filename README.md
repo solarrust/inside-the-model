@@ -5,7 +5,7 @@ Scripts and measurements behind a blog series on [blog.alena.rocks](https://blog
 | Folder | Article |
 | --- | --- |
 | [`token-tax`](token-tax) | [Is English really the cheapest language for prompts?](https://blog.alena.rocks/en/token-tax/) The language tax in tokens and the cost of typos. |
-| [`embeddings-map`](embeddings-map) | [How a word becomes a point in space: embeddings](https://blog.alena.rocks/en/embeddings-map/) A meaning map of 910 Doka articles. |
+| [`embeddings-map`](embeddings-map) | [A map of meaning: how a model guesses what you're asking](https://blog.alena.rocks/en/embeddings-map/) A meaning map of 910 Doka articles. |
 
 The author's personal data (prompts, chat history) is not in the repository. Scripts that use it read it from a local `private/` folder.
 
@@ -22,7 +22,7 @@ Code: MIT. Results in `token-tax/results/` are derived from [FLORES-200](https:/
 | Папка | Статья |
 | --- | --- |
 | [`token-tax`](token-tax) | [Правда ли, что русский текст дороже английского?](https://blog.alena.rocks/token-tax/) Налог на язык в токенах и цена опечаток. |
-| [`embeddings-map`](embeddings-map) | [Как слово становится точкой в пространстве: эмбеддинги](https://blog.alena.rocks/embeddings-map/) Карта смыслов 910 статей Доки. |
+| [`embeddings-map`](embeddings-map) | [Карта смыслов: как модель угадывает, о чём вы спрашиваете](https://blog.alena.rocks/embeddings-map/) Карта смыслов 910 статей Доки. |
 
 Личные данные автора (промпты, история разговоров) в репозиторий не входят. Скрипты, которые с ними работают, читают их из локальной папки `private/`.
 

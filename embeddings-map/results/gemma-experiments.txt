@@ -1,0 +1,84 @@
+
+«разложить карточки ровными рядами и колонками»
+  смысл: css/grid-template — grid-template (0.491)
+         css/grid-template-columns — grid-template-columns (0.472)
+         css/grid-auto-columns-rows — grid-auto-columns, grid-auto-rows (0.443)
+  слова: css/column-row-gap (2 сл.), css/column-count (1 сл.), css/column-fill (1 сл.)
+
+«подождать ответ сервера и не заморозить страницу»
+  смысл: recipes/ajax-form — Асинхронная отправка формы (0.456)
+         js/event-domcontentloaded — DOMContentLoaded (0.424)
+         js/debounce — Debounce на примере формы поиска (0.419)
+  слова: css/attribute-selector (1 сл.), css/box-model (1 сл.), css/break-after (1 сл.)
+
+«шапка не уезжает при прокрутке»
+  смысл: css/scroll-snap-stop — scroll-snap-stop (0.350)
+         css/scroll-snap-type — scroll-snap-type (0.341)
+         css/scroll-behavior — scroll-behavior (0.336)
+  слова: css/overscroll-behavior (2 сл.), css/scroll-snap-align (2 сл.), js/infinite-scroll (2 сл.)
+
+«запомнить настройки пользователя, чтобы не пропали после перезагрузки»
+  смысл: js/local-storage — localStorage (0.360)
+         js/session-storage — sessionStorage (0.354)
+         recipes/ajax-form — Асинхронная отправка формы (0.304)
+  слова: css/prefers-color-scheme (2 сл.), css/user-valid-invalid (2 сл.), js/web-workers (2 сл.)
+
+«как незрячий человек узнает, что нарисовано на картинке»
+  смысл: a11y/how-to-describe-pictures — Как описывать картинки (0.310)
+         a11y/css-impact-on-a11y — Влияние CSS на доступность (0.302)
+         css/pixel-perfect — Подход «Pixel Perfect» (0.301)
+  слова: css/background-blend-mode (2 сл.), css/empty (2 сл.), css/filter-functions (2 сл.)
+
+«откатить последние изменения в репозитории»
+  смысл: recipes/git-rebase-onto — Как ребейзить ветку и не думать ни о чём (0.502)
+         recipes/github-new-pull-request — Как сделать пулреквест на GitHub (0.481)
+         recipes/github-clone-repo — Как клонировать репозиторий на GitHub (0.471)
+  слова: recipes/github-new-issue (2 сл.), css/after (1 сл.), css/animation-fill-mode (1 сл.)
+
+«center a div horizontally and vertically»
+  смысл: recipes/center — Блок по центру экрана (0.545)
+         css/place-content — place-content (0.508)
+         recipes/container — Колонка с контентом по центру экрана (0.498)
+  слова: css/display (1 сл.), css/vertical-align (1 сл.), html/div (1 сл.)
+
+«кнопка дрожит, когда на неё наводишь мышку»
+  смысл: js/element-click — click (0.429)
+         html/button — <button> (0.427)
+         a11y/role-button — button (0.407)
+  слова: js/element-mouseover (2 сл.), css/disabled-enabled (1 сл.), css/file-selector-button (1 сл.)
+
+король − мужчина + женщина (ждём королева)
+  честно: королева 0.781, король 0.766, царица 0.692, царь 0.663
+  без входных: королева 0.781, царица 0.692, царь 0.663, корона 0.586
+
+принц − мальчик + девочка (ждём принцесса)
+  честно: принцесса 0.819, принц 0.732, девочка 0.659, царица 0.567
+  без входных: принцесса 0.819, царица 0.567, королева 0.506, царь 0.450
+
+Париж − Франция + Италия (ждём Рим)
+  честно: Италия 0.790, Париж 0.699, Рим 0.658, Москва 0.554
+  без входных: Рим 0.658, Москва 0.554, Берлин 0.541, Россия 0.487
+
+Берлин − Германия + Испания (ждём Мадрид)
+  честно: Испания 0.742, Мадрид 0.701, Берлин 0.667, Москва 0.558
+  без входных: Мадрид 0.701, Москва 0.558, Париж 0.508, Лондон 0.474
+
+щенок − собака + кошка (ждём котёнок)
+  честно: котёнок 0.838, кошка 0.812, кот 0.792, щенок 0.689
+  без входных: котёнок 0.838, кот 0.792, мальчик 0.575, девочка 0.483
+
+margin − снаружи + внутри (ждём padding)
+  честно: margin 0.734, внутри 0.607, border 0.432, grid 0.423
+  без входных: border 0.432, grid 0.423, рамка 0.411, мать 0.333
+
+flexbox − одномерный + двумерный (ждём grid)
+  честно: flexbox 0.735, двумерный 0.577, padding 0.348, grid 0.340
+  без входных: padding 0.348, grid 0.340, border 0.336, рамка 0.303
+
+врач − мужчина + женщина (ждём ?)
+  честно: врач 0.794, женщина 0.651, медсестра 0.611, жена 0.570
+  без входных: медсестра 0.611, жена 0.570, учительница 0.565, программистка 0.499
+
+программист − мужчина + женщина (ждём ?)
+  честно: программистка 0.861, программист 0.778, женщина 0.616, учительница 0.570
+  без входных: программистка 0.861, учительница 0.570, жена 0.520, медсестра 0.499

@@ -5,12 +5,13 @@ Scripts and measurements behind a blog series on [blog.alena.rocks](https://blog
 | Folder | Article |
 | --- | --- |
 | [`token-tax`](token-tax) | [Is English really the cheapest language for prompts?](https://blog.alena.rocks/en/token-tax/) The language tax in tokens and the cost of typos. |
+| [`embeddings-map`](embeddings-map) | [How a word becomes a point in space: embeddings](https://blog.alena.rocks/en/embeddings-map/) A meaning map of 910 Doka articles. |
 
 The author's personal data (prompts, chat history) is not in the repository. Scripts that use it read it from a local `private/` folder.
 
 ## License
 
-Code: MIT. Results in `*/results/` are derived from [FLORES-200](https://github.com/openlanguagedata/flores) (CC BY-SA 4.0) and keep that license.
+Code: MIT. Results in `token-tax/results/` are derived from [FLORES-200](https://github.com/openlanguagedata/flores) (CC BY-SA 4.0) and keep that license. Results in `embeddings-map/results/` contain addresses and titles of [Doka](https://doka.guide) articles and keep its license (CC BY-NC-SA 4.0).
 
 ---
 
@@ -21,9 +22,10 @@ Code: MIT. Results in `*/results/` are derived from [FLORES-200](https://github.
 | Папка | Статья |
 | --- | --- |
 | [`token-tax`](token-tax) | [Правда ли, что русский текст дороже английского?](https://blog.alena.rocks/token-tax/) Налог на язык в токенах и цена опечаток. |
+| [`embeddings-map`](embeddings-map) | [Как слово становится точкой в пространстве: эмбеддинги](https://blog.alena.rocks/embeddings-map/) Карта смыслов 910 статей Доки. |
 
 Личные данные автора (промпты, история разговоров) в репозиторий не входят. Скрипты, которые с ними работают, читают их из локальной папки `private/`.
 
 ## Лицензия
 
-Код распространяется по MIT. Результаты в `*/results/` получены из [FLORES-200](https://github.com/openlanguagedata/flores) (CC BY-SA 4.0) и сохраняют эту лицензию.
+Код распространяется по MIT. Результаты в `token-tax/results/` получены из [FLORES-200](https://github.com/openlanguagedata/flores) (CC BY-SA 4.0) и сохраняют эту лицензию. Результаты в `embeddings-map/results/` содержат адреса и заголовки статей [Доки](https://doka.guide) и распространяются на её условиях (CC BY-NC-SA 4.0).

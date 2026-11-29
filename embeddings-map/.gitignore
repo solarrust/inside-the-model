@@ -1,0 +1,7 @@
+node_modules/
+data/
+.cache/
+demo/
+results/articles.json
+results/*.f32
+results/*.log

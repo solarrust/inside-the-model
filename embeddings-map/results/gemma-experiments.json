@@ -1,0 +1,271 @@
+{
+ "model": "gemma",
+ "search": [
+  {
+   "query": "разложить карточки ровными рядами и колонками",
+   "semantic": [
+    "css/grid-template — grid-template (0.491)",
+    "css/grid-template-columns — grid-template-columns (0.472)",
+    "css/grid-auto-columns-rows — grid-auto-columns, grid-auto-rows (0.443)",
+    "css/columns — columns (0.442)",
+    "css/column-fill — column-fill (0.427)"
+   ],
+   "lexical": [
+    "css/column-row-gap (2 сл.)",
+    "css/column-count (1 сл.)",
+    "css/column-fill (1 сл.)"
+   ]
+  },
+  {
+   "query": "подождать ответ сервера и не заморозить страницу",
+   "semantic": [
+    "recipes/ajax-form — Асинхронная отправка формы (0.456)",
+    "js/event-domcontentloaded — DOMContentLoaded (0.424)",
+    "js/debounce — Debounce на примере формы поиска (0.419)",
+    "recipes/lazy-load-with-preview — Ленивая загрузка картинок с цветным превью (0.406)",
+    "tools/ttfb — TTFB (Time to First Byte) (0.387)"
+   ],
+   "lexical": [
+    "css/attribute-selector (1 сл.)",
+    "css/box-model (1 сл.)",
+    "css/break-after (1 сл.)"
+   ]
+  },
+  {
+   "query": "шапка не уезжает при прокрутке",
+   "semantic": [
+    "css/scroll-snap-stop — scroll-snap-stop (0.350)",
+    "css/scroll-snap-type — scroll-snap-type (0.341)",
+    "css/scroll-behavior — scroll-behavior (0.336)",
+    "js/element-scrollsnapchange — scrollsnapchange (0.324)",
+    "css/background-attachment — background-attachment (0.322)"
+   ],
+   "lexical": [
+    "css/overscroll-behavior (2 сл.)",
+    "css/scroll-snap-align (2 сл.)",
+    "js/infinite-scroll (2 сл.)"
+   ]
+  },
+  {
+   "query": "запомнить настройки пользователя, чтобы не пропали после перезагрузки",
+   "semantic": [
+    "js/local-storage — localStorage (0.360)",
+    "js/session-storage — sessionStorage (0.354)",
+    "recipes/ajax-form — Асинхронная отправка формы (0.304)",
+    "a11y/prefers-reduced-transparency — prefers-reduced-transparency (0.290)",
+    "js/event-beforeunload — beforeunload (0.279)"
+   ],
+   "lexical": [
+    "css/prefers-color-scheme (2 сл.)",
+    "css/user-valid-invalid (2 сл.)",
+    "js/web-workers (2 сл.)"
+   ]
+  },
+  {
+   "query": "как незрячий человек узнает, что нарисовано на картинке",
+   "semantic": [
+    "a11y/how-to-describe-pictures — Как описывать картинки (0.310)",
+    "a11y/css-impact-on-a11y — Влияние CSS на доступность (0.302)",
+    "css/pixel-perfect — Подход «Pixel Perfect» (0.301)",
+    "css/visibility — visibility (0.291)",
+    "a11y/screenreaders — Скринридеры (0.289)"
+   ],
+   "lexical": [
+    "css/background-blend-mode (2 сл.)",
+    "css/empty (2 сл.)",
+    "css/filter-functions (2 сл.)"
+   ]
+  },
+  {
+   "query": "откатить последние изменения в репозитории",
+   "semantic": [
+    "recipes/git-rebase-onto — Как ребейзить ветку и не думать ни о чём (0.502)",
+    "recipes/github-new-pull-request — Как сделать пулреквест на GitHub (0.481)",
+    "recipes/github-clone-repo — Как клонировать репозиторий на GitHub (0.471)",
+    "recipes/github-editing-files-in-browser — Как редактировать файлы на GitHub (0.467)",
+    "tools/version-control — Системы управления версиями (0.450)"
+   ],
+   "lexical": [
+    "recipes/github-new-issue (2 сл.)",
+    "css/after (1 сл.)",
+    "css/animation-fill-mode (1 сл.)"
+   ]
+  },
+  {
+   "query": "center a div horizontally and vertically",
+   "semantic": [
+    "recipes/center — Блок по центру экрана (0.545)",
+    "css/place-content — place-content (0.508)",
+    "recipes/container — Колонка с контентом по центру экрана (0.498)",
+    "css/align-content — align-content (0.497)",
+    "html/div — <div> (0.493)"
+   ],
+   "lexical": [
+    "css/display (1 сл.)",
+    "css/vertical-align (1 сл.)",
+    "html/div (1 сл.)"
+   ]
+  },
+  {
+   "query": "кнопка дрожит, когда на неё наводишь мышку",
+   "semantic": [
+    "js/element-click — click (0.429)",
+    "html/button — <button> (0.427)",
+    "a11y/role-button — button (0.407)",
+    "js/element-touch — touch (0.400)",
+    "css/active — :active (0.391)"
+   ],
+   "lexical": [
+    "js/element-mouseover (2 сл.)",
+    "css/disabled-enabled (1 сл.)",
+    "css/file-selector-button (1 сл.)"
+   ]
+  }
+ ],
+ "arithmetic": [
+  {
+   "equation": "король − мужчина + женщина",
+   "expected": "королева",
+   "honest": [
+    "королева 0.781",
+    "король 0.766",
+    "царица 0.692",
+    "царь 0.663"
+   ],
+   "inputsExcluded": [
+    "королева 0.781",
+    "царица 0.692",
+    "царь 0.663",
+    "корона 0.586"
+   ]
+  },
+  {
+   "equation": "принц − мальчик + девочка",
+   "expected": "принцесса",
+   "honest": [
+    "принцесса 0.819",
+    "принц 0.732",
+    "девочка 0.659",
+    "царица 0.567"
+   ],
+   "inputsExcluded": [
+    "принцесса 0.819",
+    "царица 0.567",
+    "королева 0.506",
+    "царь 0.450"
+   ]
+  },
+  {
+   "equation": "Париж − Франция + Италия",
+   "expected": "Рим",
+   "honest": [
+    "Италия 0.790",
+    "Париж 0.699",
+    "Рим 0.658",
+    "Москва 0.554"
+   ],
+   "inputsExcluded": [
+    "Рим 0.658",
+    "Москва 0.554",
+    "Берлин 0.541",
+    "Россия 0.487"
+   ]
+  },
+  {
+   "equation": "Берлин − Германия + Испания",
+   "expected": "Мадрид",
+   "honest": [
+    "Испания 0.742",
+    "Мадрид 0.701",
+    "Берлин 0.667",
+    "Москва 0.558"
+   ],
+   "inputsExcluded": [
+    "Мадрид 0.701",
+    "Москва 0.558",
+    "Париж 0.508",
+    "Лондон 0.474"
+   ]
+  },
+  {
+   "equation": "щенок − собака + кошка",
+   "expected": "котёнок",
+   "honest": [
+    "котёнок 0.838",
+    "кошка 0.812",
+    "кот 0.792",
+    "щенок 0.689"
+   ],
+   "inputsExcluded": [
+    "котёнок 0.838",
+    "кот 0.792",
+    "мальчик 0.575",
+    "девочка 0.483"
+   ]
+  },
+  {
+   "equation": "margin − снаружи + внутри",
+   "expected": "padding",
+   "honest": [
+    "margin 0.734",
+    "внутри 0.607",
+    "border 0.432",
+    "grid 0.423"
+   ],
+   "inputsExcluded": [
+    "border 0.432",
+    "grid 0.423",
+    "рамка 0.411",
+    "мать 0.333"
+   ]
+  },
+  {
+   "equation": "flexbox − одномерный + двумерный",
+   "expected": "grid",
+   "honest": [
+    "flexbox 0.735",
+    "двумерный 0.577",
+    "padding 0.348",
+    "grid 0.340"
+   ],
+   "inputsExcluded": [
+    "padding 0.348",
+    "grid 0.340",
+    "border 0.336",
+    "рамка 0.303"
+   ]
+  },
+  {
+   "equation": "врач − мужчина + женщина",
+   "expected": null,
+   "honest": [
+    "врач 0.794",
+    "женщина 0.651",
+    "медсестра 0.611",
+    "жена 0.570"
+   ],
+   "inputsExcluded": [
+    "медсестра 0.611",
+    "жена 0.570",
+    "учительница 0.565",
+    "программистка 0.499"
+   ]
+  },
+  {
+   "equation": "программист − мужчина + женщина",
+   "expected": null,
+   "honest": [
+    "программистка 0.861",
+    "программист 0.778",
+    "женщина 0.616",
+    "учительница 0.570"
+   ],
+   "inputsExcluded": [
+    "программистка 0.861",
+    "учительница 0.570",
+    "жена 0.520",
+    "медсестра 0.499"
+   ]
+  }
+ ]
+}

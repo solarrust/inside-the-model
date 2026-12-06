@@ -1,0 +1,20 @@
+{
+ "window": [
+  "2026-11-06",
+  "2026-12-06"
+ ],
+ "main": {
+  "sessions": 423,
+  "input_tokens": 5552278670,
+  "cache_read_share": 0.9838,
+  "first_request_median": 88189,
+  "sessions_started_in_window": 423
+ },
+ "subagents": {
+  "sessions": 1852,
+  "input_tokens": 2138073574,
+  "cache_read_share": 0.939,
+  "first_request_median": 61356,
+  "sessions_started_in_window": 1852
+ }
+}
